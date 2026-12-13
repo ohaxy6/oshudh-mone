@@ -1,0 +1,35 @@
+{
+    "name": "ওষুধ মনে",
+    "short_name": "ওষুধ মনে",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0C2C54",
+    "theme_color": "#0D9488",
+    "description": "পরিবারের ওষুধের রিমাইন্ডার, স্টক ও প্রেসক্রিপশন ভল্ট",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
